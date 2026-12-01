@@ -26,12 +26,12 @@
     url: https://cvpr.thecvf.com/Conferences/2026
     display: CVPR 2027 (Under Review)
 
-- title: "Anonymous Title"
+- title: "FRGFormer: Firing-Rate-Guided Spiking Attention on a Continuous Budget"
   image: blank.png
   authors: Md Tanvir Islam, Doheun Cha, Javier Del Ser, Khan Muhammad, Sangtae Ahn 
   link:
     url: https://aaai.org/conference/aaai/aaai-27/
-    display: AAAI 2027 (Under Review)
+    display: AAAI 2027 (accepted)
 
 - title: "Dual-Event-Triggered Resilient Sliding-Mode Formation Control for Leader-Follower Spacecraft Swarms Under DoS Attacks"
   image: blank.png
