@@ -33,6 +33,13 @@
     url: https://aaai.org/conference/aaai/aaai-27/
     display: AAAI 2027 (Under Review)
 
+- title: "Dual-Event-Triggered Resilient Sliding-Mode Formation Control for Leader-Follower Spacecraft Swarms Under DoS Attacks"
+  image: blank.png
+  authors: G. Narayanan, M. Baskar, Sangmoon Lee, Sangtae Ahn
+  link:
+    url: https://www.ieee-jas.net/
+    display: IEEE/CAA Journal of Automatica Sinica (2026)
+
 - title: "Resilient Event-Triggered Control for Saturated Networked Systems Using a Sampling Interval-Based Fractional Integral Inequality with Applications to Renewable Energy Systems"
   image: blank.png
   authors: G. Narayanan, V. Gokulakrishnan, Hong-Li Li, Yong Wang, Sangtae Ahn
