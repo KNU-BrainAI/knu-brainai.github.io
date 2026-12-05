@@ -33,7 +33,7 @@ see also [Google Scholar](https://scholar.google.com/citations?hl=en&user=F-LXQw
 </pubtit>
   <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" class="img-responsive" width="100%" style="float: center" />
   {{ publi.authors }} <br />
-  <em>{{ publi.journal }}</em> <a href="{{ publi.link.url }}">{{ publi.link.display }}</a><br />
+  <em>{{ publi.journal }}</em> <a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.link.display }}</a><br />
    </div>
 </div>
   
