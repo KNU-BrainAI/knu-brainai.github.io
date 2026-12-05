@@ -16,28 +16,28 @@
   image: blank.png
   authors: Jihoon Lee, Moonsung Kang, Sangtae Ahn
   link:
-    url: https://cvpr.thecvf.com/Conferences/2026
+    url: https://cvpr.thecvf.com/Conferences/2027
     display: CVPR 2027 (Under Review)
 
 - title: "Anonymous Title"
   image: blank.png
   authors: Sanaullah Chowdhury, Lameya Sabrin, Md Tanvir Islam, Gibeom Kim, Sangmoon Lee, Sangtae Ahn
   link:
-    url: https://cvpr.thecvf.com/Conferences/2026
+    url: https://cvpr.thecvf.com/Conferences/2027
     display: CVPR 2027 (Under Review)
 
 - title: "Anonymous Title"
   image: blank.png
   authors: Lameya Sabrin, Sanaullah Chowdhury, Md Tanvir Islam, Gibeom Kim, Sangmoon Lee, Sangtae Ahn
   link:
-    url: https://cvpr.thecvf.com/Conferences/2026
+    url: https://cvpr.thecvf.com/Conferences/2027
     display: CVPR 2027 (Under Review)
 
 - title: "Anonymous Title"
   image: blank.png
   authors: Sanaullah Chowdhury, Lameya Sabrin, Sangtae Ahn
   link:
-    url: https://cvpr.thecvf.com/Conferences/2026
+    url: https://cvpr.thecvf.com/Conferences/2027
     display: CVPR 2027 (Under Review)
 
 - title: "FRGFormer: Firing-Rate-Guided Spiking Attention on a Continuous Budget"
@@ -55,31 +55,35 @@
     display: IEEE/CAA Journal of Automatica Sinica (2026)
 
 - title: "Resilient Event-Triggered Control for Saturated Networked Systems Using a Sampling Interval-Based Fractional Integral Inequality with Applications to Renewable Energy Systems"
+  paper: https://www.sciencedirect.com/science/article/pii/S0016003226009063
   image: blank.png
   authors: G. Narayanan, V. Gokulakrishnan, Hong-Li Li, Yong Wang, Sangtae Ahn
   link:
-    url: https://www.sciencedirect.com/science/article/pii/S0016003226009063
+    url: https://www.sciencedirect.com/journal/journal-of-the-franklin-institute
     display: Journal of the Franklin Institute (2026)
 
 - title: "GaussVLA: Geometry-Aware Spatial Reasoning for Vision-Language-Action Model"
+  paper: https://bmvc2026.bmva.org/proceedings/papers/paper_00121/
   image: blank.png
   authors: Md Selim Sarowar, Md Tanvir Islam, Sungho Kim, Sangtae Ahn 
   link:
-    url: https://bmvc2026.bmva.org/proceedings/papers/paper_00121/
+    url: https://bmvc2026.bmva.org/
     display: BMVC 2026
 
 - title: "NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking"
+  paper: https://bmvc2026.bmva.org/proceedings/papers/paper_01796/
   image: blank.png
   authors: Inzamamul Alam, Md Tanvir Islam, Juhun Lee, Sangtae Ahn, Simon S. Woo
   link:
-    url: https://bmvc2026.bmva.org/proceedings/papers/paper_01796/
+    url: https://bmvc2026.bmva.org/
     display: BMVC 2026
 
 - title: "	HNH40K: A Robust Dataset and Risk-Weighted Learning for Hand Filtering"
+  paper: https://bmvc2026.bmva.org/proceedings/papers/paper_00652/
   image: blank.png
   authors: ASHIKUZZAMAN, Md Selim Sarowar, Md Tanvir Islam, Fath U Min Ullah, HAYOUNG OH, Sambit Bakshi, Sangtae Ahn, Khan Muhammad
   link:
-    url: https://bmvc2026.bmva.org/proceedings/papers/paper_00652/
+    url: https://bmvc2026.bmva.org/
     display: BMVC 2026
 
 - title: "SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation"
@@ -91,45 +95,50 @@
     display: IROS 2026
 
 - title: "Distribution-Alignment Bridge for Uncertainty-Aware Text-to-Video Retrieval"
+  paper: https://link.springer.com/chapter/10.1007/978-3-032-37020-4_19
   image: blank.png
   authors: Kyeongmo Chae, Jihoon Lee, Sangtae Ahn
   link:
-    url: https://link.springer.com/chapter/10.1007/978-3-032-37020-4_19
+    url: https://eccv.ecva.net/
     display: ECCV 2026
 
 - title: "Fuzzy observer-based average-delayed impulsive control of fractional-order nonlinear systems using a sampling mechanism and its applications"
+  paper: https://link.springer.com/article/10.1007/s11071-025-12135-7
   image: blank.png
   authors: G. Narayanan, Sangtae Ahn, Young Hoon Joo, Yong Wang, Jae Hoon Jeong
   link:
-    url: https://link.springer.com/article/10.1007/s11071-025-12135-7
+    url: https://link.springer.com/journal/11071
     display: Nonlinear Dynamics (2026)
 
 - title: "SpikeRain: Towards Energy-Efficient Single Image Deraining with Spiking Neural Networks"
+  paper: https://openaccess.thecvf.com/content/WACV2026/html/Islam_SpikeRain_Towards_Energy-Efficient_Single_Image_Deraining_with_Spiking_Neural_Networks_WACV_2026_paper.html
   image: blank.png
   authors: Md Tanvir Islam, Inzamamul Alam, Sambit Bakshi, Khan Muhammad, Javier Del Ser, Sangtae Ahn
   link:
-    url: https://openaccess.thecvf.com/content/WACV2026/html/Islam_SpikeRain_Towards_Energy-Efficient_Single_Image_Deraining_with_Spiking_Neural_Networks_WACV_2026_paper.html
+    url: https://wacv.thecvf.com/Conferences/2026
     display: WACV 2026
 
 - title: "Spatially-Guided Self-Attention Refinement for Zero-Shot Hair Segmentation"
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/42228
   image: blank.png
   authors: Suin Kim, Jihoon Lee, Moonsung Kang, Doheun Cha, Sangtae Ahn
   link:
-    url: https://ojs.aaai.org/index.php/AAAI/article/view/42228
+    url: https://aaai.org/conference/aaai/aaai-26/
     display: AAAI 2026
 
 - title: "Reinforcement Learning-Based IT-2 Fuzzy Fractional-Order Sliding Mode Control for Leader-Follower Formation Tracking of Flexible-Joint Robots"
+  paper: https://ieeexplore.ieee.org/document/11271812
   image: blank.png
   authors: G. Narayanan, Sangmoon Lee, Sangtae Ahn
   link:
-    url: https://ieeexplore.ieee.org/document/11271812
+    url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=91
     display: IEEE Transactions on Fuzzy Systems (2026)
 
 - title: "KF-SSM: Long-Term Time Series Forecasting for Industrial Robot Calibration via Kalman Filter-Based State Space Model"
   image: blank.png
   authors: G. Narayanan, Md Tanvir Islam, Sangmoon Lee, Sangtae Ahn
   link:
-    url: 
+    url: https://www.iros25.org/
     display: IROS 2025
 
 - title: "Probabilistic Distribution Bridge for Text-Video Retrieval"
@@ -140,24 +149,27 @@
     display: JKAIA 2025
 
 - title: "Intelligent Resilient Security Control for Fractional-Order Multi-Agent Networked Systems Using Reinforcement Learning and Event-Triggered Communication Mechanism"
+  paper: https://ieeexplore.ieee.org/document/10916807
   image: blank.png
   authors: G. Narayanan, Rajagopal Karthikeyan, Sangmoon Lee, Sangtae Ahn
   link:
-    url: https://ieeexplore.ieee.org/document/10916807
+    url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036
     display: IEEE Transactions on Cybernetics (2025)
 
 - title: "Reinforcement Learning-Based Prescribed-Time Fault-Tolerant Fuzzy Optimal Tracking Control for Stochastic Nonlinear Systems and Its Application to Robot Arm"
+  paper: https://ieeexplore.ieee.org/document/11235956
   image: blank.png
   authors: G. Narayanan, Sangmoon Lee, Sangtae Ahn
   link:
-    url: https://ieeexplore.ieee.org/document/11235956
+    url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221021
     display: IEEE Transactions on Systems, Man and Cybernetics - Systems (2025)
 
 - title: "Embedded machine learning framework for respiratory disease detection"
+  paper: https://www.sciencedirect.com/science/article/pii/S174680942501643X?dgcid=author
   image: blank.png
   authors: Mehadi Hasan Bijoy, Mohtasin Fuad, H.M. Nahid Kawsar, Md Tanvir Islam, Kamrul Hasan, Sangtae Ahn
   link:
-    url: https://www.sciencedirect.com/science/article/pii/S174680942501643X?dgcid=author
+    url: https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control
     display: Biomedical Signal Processing and Control (2026)
 
 - title: "Anonymous title (related to Diffusion for Image Editing)"
@@ -206,7 +218,7 @@
   image: blank.png
   authors: Zulfiqar Ahmad Khan, Sangtae Ahn 
   link:
-    url: 
+    url: https://www.sciencedirect.com/journal/applied-energy
     display: Applied Energy (in revision)
 
 - title: "Dual-Event-Triggered Sliding Mode Security Control for Leader-Follower Spacecraft Swarms Under DoS Attacks"
@@ -217,10 +229,11 @@
     display: Under Review
 
 - title: "Adaptive Boundary Control for Delayed Fractional-Order Multi-Agent Systems with Parabolic PDEs and Its Application to the Temperature Dynamics of Cooling Fins on the Surface of High-Speed Aircraft"
+  paper: https://www.tandfonline.com/eprint/HY8AEGJCUAMFIWCBEG8R/full?target=10.1080/00207721.2026.2687895
   image: blank.png
   authors: Saravanan Shanmugam, G. Narayanan, Mohamed Rhaima, Karthikeyan Rajagopal, Sangtae Ahn
   link:
-    url: https://www.tandfonline.com/eprint/HY8AEGJCUAMFIWCBEG8R/full?target=10.1080/00207721.2026.2687895
+    url: https://www.tandfonline.com/journals/tsys20
     display: International Journal of Systems Science (2026)
     
 - title: "Observer-based Sampled-data Fuzzy Control for a Class of Fractional-order Nonlinear Systems via Average Delayed Impulses and Its Application"
@@ -245,343 +258,391 @@
     display: Under Review
 
 - title: "Adversarially regularized transformer with channel-wise noise for robust hand gesture recognition using surface electromyography"
+  paper: https://link.springer.com/article/10.1007/s13534-025-00529-w?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20251111&utm_content=10.1007/s13534-025-00529-w
   image: blank.png
   authors: Doheun Cha, Dong-Gyu Lee, Sangtae Ahn
   link:
-    url: https://link.springer.com/article/10.1007/s13534-025-00529-w?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20251111&utm_content=10.1007/s13534-025-00529-w
+    url: https://link.springer.com/journal/13534
     display: Biomedical Engineering Letters (2025)
     
 - title: "Secure communication based on an impulsive and event-triggered synchronization control mechanism of fractional-order chaotic complex-valued memristive neural networks"
+  paper: https://link.springer.com/article/10.1007/s00500-025-10963-8
   image: blank.png
   authors: G. Narayananan, M. Syed Ali, Sangtae Ahn, Rajagopal Karthikeyan, Girenggrai Rajchakit, J. Anuwat
   link:
-    url: https://link.springer.com/article/10.1007/s00500-025-10963-8
+    url: https://link.springer.com/journal/500
     display: Soft Computing (2025)
 
 - title: "Context-Aware Dynamic Integration for Scene Recognition"
+  paper: https://www.mdpi.com/2227-7390/13/19/3102
   image: blank.png
   authors: Chan Ho Bae, Sangtae Ahn
   link:
-    url: https://www.mdpi.com/2227-7390/13/19/3102
+    url: https://www.mdpi.com/journal/mathematics
     display: Mathematics (2025)
   
 - title: "Multimodal Feature Fusion for Human Activity Recognition Using Human-Centric Temporal Transformers "
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S0952197625018469
   image: blank.png
   authors: Samee Ullah Khan, Maryam Sultana, Sufyan Danish, Deepak Gupta, Norah Saleh Alghamdi, Dong-Gyu Lee, Sangtae Ahn
   link:
-    url: https://www.sciencedirect.com/science/article/abs/pii/S0952197625018469
+    url: https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence
     display: Engineering Applications of Artificial Intelligence (2025)
   
 - title: "Optimal fractional fuzzy sliding-mode control for fractional-order fuzzy systems based on actor-critic reinforcement learning scheme"
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S0016003225002972
   image: blank.png
   authors: G. Narayanan, Sangmoon Lee, Sangtae Ahn
   link:
-    url: https://www.sciencedirect.com/science/article/abs/pii/S0016003225002972
+    url: https://www.sciencedirect.com/journal/journal-of-the-franklin-institute
     display: Journal of the Franklin Institute (2025)
 
 - title: "Dynamic Adaptive Event-Triggered Mechanism for Fractional-Order Nonlinear Multi-Agent Systems with Actuator Saturation and External Disturbances: Application to Synchronous Generators"
+  paper: https://www.mdpi.com/2227-7390/13/3/524
   image: blank.png
   authors: G. Narayananan, M. Baskar, V. Gokulakrishnan, Sangtae Ahn
   link:
-    url: https://www.mdpi.com/2227-7390/13/3/524
+    url: https://www.mdpi.com/journal/mathematics
     display: Mathematics (2025)
     
 - title: "STCNet: Spatio-Temporal Cross Network with Subject-Aware Contrastive Learning for Hand Gesture Recognition in Surface EMG"
+  paper: https://www.sciencedirect.com/science/article/pii/S001048252401610X
   image: blank.png
   authors: Jaemo Yang, Doheun Cha, Dong-Gyu Lee, Sangtae Ahn
   link:
-    url: https://www.sciencedirect.com/science/article/pii/S001048252401610X
+    url: https://www.sciencedirect.com/journal/computers-in-biology-and-medicine
     display: Computers in Biology and Medicine (2025)
 
 - title: "Fractional Impulsive Controller Design of Fractional-Order Fuzzy Systems with Average Dwell-Time Strategy and Its Application to Wind Energy Systems"
+  paper: https://www.sciencedirect.com/science/article/pii/S1007570424005793
   image: blank.png
   authors: G. Narayanan, M. Syed Ali, Sangtae Ahn, Young Hoon Joo, Rajagopal Karthikeyan, Girenggrai Rajchakit
   link:
-    url: https://www.sciencedirect.com/science/article/pii/S1007570424005793
+    url: https://www.sciencedirect.com/journal/communications-in-nonlinear-science-and-numerical-simulation
     display: Communications in Nonlinear Science and Numerical Simulation (2025)
 
 - title: "Adaptive Event-Triggered Stochastic Estimator-Based Sampled-Data Fuzzy Control for Fractional-Order Permanent Magnet Synchronous Generator-Based Wind Energy Systems"
+  paper: https://www.sciencedirect.com/science/article/pii/S0957417424024035
   image: blank.png
   authors: G. Narayanan, Sangtae Ahn, Yong Wang, Jae Hoon Jeong, Young Hoon Joo
   link:
-    url: https://www.sciencedirect.com/science/article/pii/S0957417424024035
+    url: https://www.sciencedirect.com/journal/expert-systems-with-applications
     display: Expert Systems with Applications (2025)
 
 - title: "DAFT-GAN: Dual Affine Transformation Generative Adversarial Network for Text-Guided Image Inpainting"
+  paper: https://dl.acm.org/doi/10.1145/3664647.3681662
   image: blank.png
   authors: Jihoon Lee, Yunhong Min, Hwidong Kim, Sangtae Ahn
   link:
-    url: https://dl.acm.org/doi/10.1145/3664647.3681662
+    url: https://2024.acmmm.org/
     display: ACM Multimedia 2024
 
 - title: "Object Detection in Surveillance Video using EEG with Domain Adaptation Approach"
+  paper: https://ieeexplore.ieee.org/abstract/document/10480519
   image: blank.png
   authors: Min-Hu Yun, Hyeonjin Jang, Sangtae Ahn, Hyun-Chul Kim
   link:
-    url: https://ieeexplore.ieee.org/abstract/document/10480519
+    url: https://brain.korea.ac.kr/bci2024/
     display: 12th International Winter Conference on Brain-Computer Interface (2024)
 
 - title: "Optimizing Prompts using In-Context Few-Shot Learning for Text-to-Image Generative Models"
+  paper: https://ieeexplore.ieee.org/document/10378642
   image: blank.png
   authors: Seunghun Lee, Jihoon Lee, Chan Ho Bae, Myung-Seok Choi, Ryong Lee, Sangtae Ahn
   link:
-    url: https://ieeexplore.ieee.org/document/10378642
+    url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6287639
     display: IEEE Access (2024)
 
 - title: "TSANet: Multibranch Attention Deep Neural Network for Classifying Tactile Selective Attention in Brain-Computer Interfaces"
+  paper: https://link.springer.com/article/10.1007/s13534-023-00309-4
   image: blank.png
   authors: Hyeonjin Jang, Jae Seong Park, Sung Chan Jun, Sangtae Ahn
   link:
-    url: https://link.springer.com/article/10.1007/s13534-023-00309-4
+    url: https://link.springer.com/journal/13534
     display: Biomedical Engineering Letters (2024)
     
 - title: "Experimental Study of Morphological Analyzers for Topic Categorization in News Articles"
+  paper: https://www.mdpi.com/2076-3417/13/19/10572
   image: blank.png
   authors: Sangtae Ahn
   link:
-    url: https://www.mdpi.com/2076-3417/13/19/10572
+    url: https://www.mdpi.com/journal/applsci
     display: Applied Sciences (2023)
 
 - title: "Improving the performance of object detection by preserving balanced class distribution"
+  paper: https://www.mdpi.com/2227-7390/11/21/4460
   image: blank.png
   authors: Heewon Lee, Sangtae Ahn
   link:
-    url: https://www.mdpi.com/2227-7390/11/21/4460
+    url: https://www.mdpi.com/journal/mathematics
     display: Mathematics (2023)
   
 - title: "Alpha transcranial alternating current stimulation reduces depressive symptoms in people with schizophrenia and auditory hallucinations: a double-blind, randomized clinical trial"
+  paper: https://www.nature.com/articles/s41537-022-00321-0
   image: blank.png
   authors: Mengsen Zhang, Rachel B. Force, Christopher Walker, Sangtae Ahn, L. Fredrik Jarskog, Flavio Frohlich
   link:
-    url: https://www.nature.com/articles/s41537-022-00321-0
+    url: https://www.nature.com/schz/
     display: Schizophrenia (2022)
 
 - title: "Individualized Diagnosis of Preclinical Alzheimer’s Disease using Deep Neural Networks"
+  paper: "https://www.sciencedirect.com/science/article/pii/S0957417422015913?dgcid=author#!"
   image: blank.png
   authors: Jinhee Park, Sehyeon Jang, Jeonghwan Gwak, Byeong C. Kim, Jang Jae Lee, Kyu Yeong Choi, Kun Ho Lee, Sung Chan Jun, Gil-Jin Jang, Sangtae Ahn
   link:
-    url: https://www.sciencedirect.com/science/article/pii/S0957417422015913?dgcid=author#!
+    url: https://www.sciencedirect.com/journal/expert-systems-with-applications
     display: Expert Systems with Applications (2022)
   
 - title: "Image Generation from Korean Dialogue Text via Prompt-based Few-shot Learning"
+  paper: https://www.koreascience.kr/article/CFKO202226455347464.page
   image: blank.png
   authors: Eunchan Lee, Sangtae Ahn
   link:
-    url: https://www.koreascience.kr/article/CFKO202226455347464.page
+    url: http://www.hclt.kr/
     display: The 34th Annual Conference on Human and Language Technology (2022)
   
 - title: "Improving Text Classification using Korean Text Style Transfer based Data Augmentation"
+  paper: https://www.koreascience.kr/article/CFKO202226455347903.page
   image: blank.png
   authors: Eunwoo Go, Eunchan Lee, Sangtae Ahn
   link:
-    url: https://www.koreascience.kr/article/CFKO202226455347903.page
+    url: http://www.hclt.kr/
     display: The 34th Annual Conference on Human and Language Technology (2022)
 
 - title: "Generating Literature-Style Sentences based on Summarized Text"
+  paper: https://www.koreascience.kr/article/CFKO202226455339339.page
   image: blank.png
   authors: Bugwang Choe, Eunchan Lee, Sangtae Ahn
   link:
-    url: https://www.koreascience.kr/article/CFKO202226455339339.page
+    url: http://www.hclt.kr/
     display: The 34th Annual Conference on Human and Language Technology (2022)
   
 - title: "Comparative Study of Multiclass Text Classification in Research Proposals Using Pretrained Language Models"
+  paper: https://www.mdpi.com/2076-3417/12/9/4522
   image: blank.png
   authors: Eunchan Lee, Changhyeon Lee, Sangtae Ahn
   link:
-    url: https://www.mdpi.com/2076-3417/12/9/4522
+    url: https://www.mdpi.com/journal/applsci
     display: Applied Sciences (2022)
   
 - title: "Differing dose details and controlling confounding covariates in modulating motor cortex excitability by transcranial direct current stimulation"
+  paper: https://www.brainstimjrnl.com/article/S1935-861X(21)00115-7/fulltext
   image: blank.png
   description: 
   authors: Flavio Frohlich, Sangtae Ahn
   link:
-    url: https://www.brainstimjrnl.com/article/S1935-861X(21)00115-7/fulltext
+    url: https://www.brainstimjrnl.com/
     display: Brain Stimulation (2021)
   
 - title: "Transcranial Alternating Current Stimulation Reduces Network Hypersynchrony and Persistent Vertigo"
+  paper: https://onlinelibrary.wiley.com/doi/10.1111/ner.13389
   image: blank.png
   description: 
   authors: Sangtae Ahn, Diamond Gleghorn, Benjamin C Doudican, Flavio Frohlich, Yoon-Hee Cha
   link:
-    url: https://onlinelibrary.wiley.com/doi/10.1111/ner.13389
+    url: https://www.neuromodulationjournal.org/
     display: Neuromodulation (2021)
 
 - title: "Transcranial Alternating Current Stimulation Entrains Alpha Oscillations by Preferential Phase Synchronization of Fast-Spiking Cortical Neurons to Stimulation Waveform"
+  paper: https://www.nature.com/articles/s41467-021-23021-2
   image: blank.png
   authors: Wei Huang, Iain Stitt, Ehsan Negahbani, D.J. Passey, Sangtae Ahn, Marshall Davey, Moritz Dannhauer, Thien Doan, Anna Hoover, Angel Peterchev, Susanne Radtke-Schuller, Flavio Frohlich
   link:
-    url: https://www.nature.com/articles/s41467-021-23021-2
+    url: https://www.nature.com/ncomms/
     display: Nature Communications (2021)
     
 - title: "Pinging the Brain with Transcranial Magnetic Stimulation Reveals Cortical Reactivity in Time and Space"
+  paper: https://www.brainstimjrnl.com/article/S1935-861X(21)00023-1/fulltext
   image: blank.png
   authors: Sangtae Ahn, Flavio Frohlich
   link:
-    url: https://www.brainstimjrnl.com/article/S1935-861X(21)00023-1/fulltext
+    url: https://www.brainstimjrnl.com/
     display: Brain Stimulation (2021)
     
 - title: "Progesterone modulates theta oscillations in the frontal-parietal network"
+  paper: http://onlinelibrary.wiley.com/doi/full/10.1111/psyp.13632
   image: blank.png
   description: 
   authors: Justin Riddle, Sangtae Ahn, Trevor McPherson, Susan Girdler, Flavio Frohlich
   link:
-    url: http://onlinelibrary.wiley.com/doi/full/10.1111/psyp.13632
+    url: https://onlinelibrary.wiley.com/journal/14698986
     display:  Psychophysiology (2020)
 
 - title: "Neurophysiological Substrates of Configural Face Perception in Schizotypy"
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S0920996419305031
   image: blank.png
   authors: Sangtae Ahn, Caroline Lustenberger, L. Fredrik Jarskog, Flavio Frohlich
   link:
-    url: https://www.sciencedirect.com/science/article/abs/pii/S0920996419305031
+    url: https://www.sciencedirect.com/journal/schizophrenia-research
     display: Schizophrenia Research (2020)
     
 - title: "Exploring the relationship between geomagnetic activity and human heart rate variability"
+  paper: https://link.springer.com/article/10.1007/s00421-020-04369-7
   image: blank.png
   authors: Matthew Mattoni†, Sangtae Ahn†, Flavio Frohlich
   link:
-    url: https://link.springer.com/article/10.1007/s00421-020-04369-7
+    url: https://link.springer.com/journal/421
     display: European Journal of Applied Physiology (2020)
     
 - title: "Brain-derived neurotrophic factor (BDNF) polymorphism gates the efficacy of tACS to modulate neural oscillations"
+  paper: https://www.sciencedirect.com/science/article/pii/S1935861X20300917
   image: blank.png
   description: 
   authors: Justin Riddle, Trevor McPherson, Alana K. Atkins, Christopher P. Walker, Sangtae Ahn, Flavio Frohlich
   link:
-    url: https://www.sciencedirect.com/science/article/pii/S1935861X20300917
+    url: https://www.brainstimjrnl.com/
     display: Brain Stimulation (2020)
 
 - title: "Ergonomic Issues in Brain-Computer Interface Technologies: Current Status, Challenges, and Future Direction"
+  paper: https://www.hindawi.com/journals/cin/2020/4876397/
   image: blank.png
   description: 
   authors: Hyun Jae Baek, Hyun Seok Kim, Minkyu Ahn, Hohyun Cho, Sangtae Ahn
   link:
-    url: https://www.hindawi.com/journals/cin/2020/4876397/
+    url: https://onlinelibrary.wiley.com/journal/4132
     display: Computational Intelligence and Neuroscience (2020)
 
 - title: "Targeting the Autonomic Nervous System Balance in Patients with Chronic Low Back Pain Using Transcranial Alternating Current Stimulation: A Randomized, Crossover, Double-Blind, Placebo-Controlled Pilot Study"
+  paper: https://www.dovepress.com/articles.php?article_id=50364
   image: blank.png
   authors: Julianna H. Prim†, Sangtae Ahn†, Morgan L. Alexander, Karen L. McCulloch, Flavio Frohlich
   link:
-    url: https://www.dovepress.com/articles.php?article_id=50364
+    url: https://www.dovepress.com/journal-of-pain-research-journal
     display: Journal of Pain Research (2019)
 
 - title: "Targeting reduced neural oscillations in patients with schizophrenia by transcranial alternating current stimulation"
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S1053811918320287
   image: blank.png
   authors: Sangtae Ahn, Juliann M. Mellin, Sankaraleengam Alagapan, Morgan L. Alexander, John H. Gilmore, L. Fredrik Jarskog, Flavio Frohlich
   link:
-    url: https://www.sciencedirect.com/science/article/abs/pii/S1053811918320287
+    url: https://www.sciencedirect.com/journal/neuroimage
     display: NeuroImage (2019)
 
 - title: "Identifying and Engaging Neuronal Oscillations by Transcranial Alternating Current Stimulation in Patients with Chronic Low Back Pain: A Randomized, Crossover, Double-Blind, Sham-Controlled Pilot Study"
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S1526590018306424?via%3Dihub
   image: blank.png
   authors: Sangtae Ahn†, Julianna H. Prim†, Morgan L. Alexander, Karen L. McCulloch, Flavio Frohlich
   link:
-    url: https://www.sciencedirect.com/science/article/abs/pii/S1526590018306424?via%3Dihub
+    url: https://www.jpain.org/
     display: Journal of Pain (2019)
   
 - title: "Modulating Neural Oscillations by Transcranial Static Magnetic Field Stimulation of the Dorsolateral Prefrontal Cortex: A crossover, double‐blind, sham‐controlled pilot study"
+  paper: https://onlinelibrary.wiley.com/doi/abs/10.1111/ejn.14232
   image: blank.png
   authors: Alec Sheffield, Sangtae Ahn, Sankaraleengam Alagapan, Flavio Frohlich
   link:
-    url: https://onlinelibrary.wiley.com/doi/abs/10.1111/ejn.14232
+    url: https://onlinelibrary.wiley.com/journal/14609568
     display: European Journal of Neuroscience (2019)
   
 - title: "Inter-brain phase synchronization during turn-taking verbal interaction – A hyperscanning study using simultaneous EEG/MEG"
+  paper: https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.23834
   image: blank.png
   authors: Sangtae Ahn, Hohyun Cho, Moonyoung Kwon, Kiwoong Kim, Hyukchan Kwon, Bong Soo Kim, Won Seok Chang, Jin Woo Chang, Sung Chan Jun
   link:
-    url: https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.23834
+    url: https://onlinelibrary.wiley.com/journal/10970193
     display: Human Brain Mapping (2018)
   
 - title: "User’s Self-Prediction of Performance in Motor Imagery Brain–Computer Interface"
+  paper: https://www.frontiersin.org/articles/10.3389/fnhum.2018.00059/full
   image: blank.png
   authors: Minkyu Ahn, Hohyun Cho, Sangtae Ahn, Sung Chan Jun
   link:
-    url: https://www.frontiersin.org/articles/10.3389/fnhum.2018.00059/full
+    url: https://www.frontiersin.org/journals/human-neuroscience
     display: Frontiers in Human Neuroscience (2018)
   
 - title: "Multi-modal integration of EEG-fNIRS for brain-computer interface – current limitations and future directions"
+  paper: https://www.frontiersin.org/articles/10.3389/fnhum.2017.00503/full
   image: blank.png
   authors: Sangtae Ahn, Sung Chan Jun
   link:
-    url: https://www.frontiersin.org/articles/10.3389/fnhum.2017.00503/full
+    url: https://www.frontiersin.org/journals/human-neuroscience
     display: Frontiers in Human Neuroscience (2017)
   
 - title: "EEG datasets for motor imagery brain computer interface"
+  paper: https://academic.oup.com/gigascience/article/6/7/gix034/3796323
   image: blank.png
   authors: Hohyun Cho, Minkyu Ahn, Sangtae Ahn, Moonyoung Kwon, Sung Chan Jun
   link:
-    url: https://academic.oup.com/gigascience/article/6/7/gix034/3796323
+    url: https://academic.oup.com/gigascience
     display: GigaScience (2017)
   
 - title: "Cognitive responses and cortical oscillatory processing at various stereoscopic depths – a simultaneous EEG/MEG study"
+  paper: https://content.iospress.com/articles/journal-of-integrative-neuroscience/jin018
   image: blank.png
   authors: Hohyun Cho, Min-Koo Kang, Sangtae Ahn, Moonyoung Kwon, Kuk-Jin Yoon, Kiwoong Kim, Sung Chan Jun
   journal: Journal of Integrative Neuroscience (2017)
   link:
-    url: https://content.iospress.com/articles/journal-of-integrative-neuroscience/jin018
+    url: https://www.imrpress.com/journal/JIN
     display: Journal of Integrative Neuroscience (2017)
   
 - title: "Utilization of a combined EEG/NIRS system to predict driver drowsiness"
+  paper: https://www.nature.com/articles/srep43933
   image: blank.png
   authors: Thien Nguyen†, Sangtae Ahn†,  Hyojung Jang, Jae Gwan Kim, Sung Chan Jun
   link:
-    url: https://www.nature.com/articles/srep43933
+    url: https://www.nature.com/srep/
     display: Scientific Reports (2017)
   
 - title: "Cortical Responses and Shape Complexity of Stereoscopic Image - A Simultaneous EEG/MEG Study"
+  paper: https://www.karger.com/Article/Abstract/442617
   image: blank.png
   authors: Hohyun Cho, Min-Koo Kang, Sangtae Ahn, Moonyoung Kwon, Kuk-Jin Yoon, Kiwoong Kim, Sung Chan Jun
   link:
-    url: https://www.karger.com/Article/Abstract/442617
+    url: https://karger.com/nsg
     display: NeuroSignals (2016)
   
 - title: "Exploring Neuro-Physiological Correlates of Drivers' Mental Fatigue Caused by Sleep Deprivation Using Simultaneous EEG, ECG, and fNIRS Data"
+  paper: https://www.frontiersin.org/articles/10.3389/fnhum.2016.00219/full
   image: blank.png
   authors: Sangtae Ahn†, Thien Nguyen†, Hyojung Jang, Jae Gwan Kim, Sung Chan Jun
   link:
-    url: https://www.frontiersin.org/articles/10.3389/fnhum.2016.00219/full
+    url: https://www.frontiersin.org/journals/human-neuroscience
     display: Frontiers in Human Neuroscience (2016)
   
 - title: "Steady-state somatosensory evoked potential for brain-computer interface–present and future"
+  paper: https://www.frontiersin.org/articles/10.3389/fnhum.2015.00716/full
   image: blank.png
   authors: Sangtae Ahn, Kiwoong Kim, Sung Chan Jun
   link:
-    url: https://www.frontiersin.org/articles/10.3389/fnhum.2015.00716/full
+    url: https://www.frontiersin.org/journals/human-neuroscience
     display: Frontiers in Human Neuroscience (2016)
   
 - title: "Achieving a hybrid brain-computer interface with tactile selective attention and motor imagery"
+  paper: https://iopscience.iop.org/article/10.1088/1741-2560/11/6/066004
   image: blank.png
   authors: Sangtae Ahn, Minkyu Ahn, Hohyun Cho, Sung Chan Jun
   link:
-    url: https://iopscience.iop.org/article/10.1088/1741-2560/11/6/066004
+    url: https://iopscience.iop.org/journal/1741-2552
     display: Journal of Neural Engineering (2014)
   
 - title: "Gamma band activity associated with BCI performance - Simultaneous MEG/EEG study"
+  paper: https://www.frontiersin.org/articles/10.3389/fnhum.2013.00848/full
   image: blank.png
   authors: Minkyu Ahn, Sangtae Ahn, Jun Hee Hong, Hohyun Cho, Kiwoong Kim, Bong Soo Kim, Jin Woo Chang, Sung Chan Jun
   link:
-    url: https://www.frontiersin.org/articles/10.3389/fnhum.2013.00848/full
+    url: https://www.frontiersin.org/journals/human-neuroscience
     display: Frontiers in Human Neuroscience (2013)
   
 - title: "High Theta and Low Alpha Powers may be Indicative of BCI-Illiteracy in Motor Imagery"
+  paper: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080886
   image: blank.png
   authors: Minkyu Ahn, Hohyun Cho, Sangtae Ahn, Sung Chan Jun
   link:
-    url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080886
+    url: https://journals.plos.org/plosone/
     display: PLoS ONE (2013)
   
 - title: "Brain Game-Application of Brain Computer Interface: Usability Test through the Demonstration"
+  paper: http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01958818&language=ko_KR
   image: blank.png
   authors: Minkyu Ahn, Sung Chan Jun, Hohyun Cho, Sangtae Ahn
   link:
-    url: http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01958818&language=ko_KR
+    url: https://www.kiise.or.kr/
     display: Journal of KIISE (2012)
   
 - title: "Comparative Study on Motor Imagery Feature Extraction Algorithms for EEG (Electroencephalograph) based Brain-Computer Interface"
+  paper: http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01738810&language=ko_KR
   image: blank.png
   authors: Hohyun Cho, Minkyu Ahn, Sangtae Ahn, Sung Chan Jun
   link:
-    url: http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01738810&language=ko_KR
+    url: https://www.kiise.or.kr/
     display: Journal of KIISE (2011)
