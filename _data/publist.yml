@@ -134,13 +134,6 @@
     url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=91
     display: IEEE Transactions on Fuzzy Systems (2026)
 
-- title: "KF-SSM: Long-Term Time Series Forecasting for Industrial Robot Calibration via Kalman Filter-Based State Space Model"
-  image: blank.png
-  authors: G. Narayanan, Md Tanvir Islam, Sangmoon Lee, Sangtae Ahn
-  link:
-    url: https://www.iros25.org/
-    display: IROS 2025
-
 - title: "Probabilistic Distribution Bridge for Text-Video Retrieval"
   image: blank.png
   authors: Kyeongmo Chae, Sangtae Ahn
