@@ -48,6 +48,11 @@ see also [Google Scholar](https://scholar.google.com/citations?hl=en&user=F-LXQw
 
 {% endfor %}
 
+{% assign leftover = number_printed | modulo: 2 %}
+{% if leftover == 1 %}
+</div>
+{% endif %}
+
 
 <!---
 
