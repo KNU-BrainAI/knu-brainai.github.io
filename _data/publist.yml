@@ -82,7 +82,8 @@
     url: https://bmvc2026.bmva.org/proceedings/papers/paper_00652/
     display: BMVC 2026
 
-- title: "SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation  "
+- title: "SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation"
+  paper: https://arxiv.org/abs/2607.10504
   image: blank.png
   authors: Md Tanvir Islam, Sai Navaneet, Sangmoon Lee, Sangtae Ahn
   link:
