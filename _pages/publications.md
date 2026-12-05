@@ -25,10 +25,11 @@ see also [Google Scholar](https://scholar.google.com/citations?hl=en&user=F-LXQw
 <div class="col-sm-6 clearfix">
  <div class="well">
   <pubtit>
- {% if publi.link.url %}
-  <a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a>
+{% assign title_url = publi.paper | default: publi.link.url %}
+{% if title_url and publi.title != "Anonymous Title" %}
+<a href="{{ title_url }}" target="_blank" rel="noopener">{{ publi.title }}</a>
 {% else %}
-  {{ publi.title }}
+{{ publi.title }}
 {% endif %}
 </pubtit>
   <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" class="img-responsive" width="100%" style="float: center" />
