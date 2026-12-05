@@ -25,7 +25,7 @@ see also [Google Scholar](https://scholar.google.com/citations?hl=en&user=F-LXQw
 <div class="col-sm-6 clearfix">
  <div class="well">
   <pubtit>
-{% assign title_url = publi.paper | default: publi.link.url %}
+{% assign title_url = publi.paper %}
 {% if title_url and publi.title != "Anonymous Title" %}
 <a href="{{ title_url }}" target="_blank" rel="noopener">{{ publi.title }}</a>
 {% else %}
